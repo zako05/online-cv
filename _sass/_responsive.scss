@@ -24,6 +24,22 @@
         margin-bottom: 0;
     }
 
+    .skillset .skills-table {
+        th.skill-category,
+        td.skill-details {
+            display: block;
+            width: 100%;
+            padding-right: 0;
+        }
+        th.skill-category {
+            padding-bottom: 2px;
+        }
+        td.skill-details {
+            padding-top: 0;
+            padding-bottom: 10px;
+        }
+    }
+
 
 }
 /* Small devices (tablets, 768px and up) */

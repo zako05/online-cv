@@ -266,6 +266,31 @@ p {
 
 
 .skillset {
+    .skills-table {
+        width: 100%;
+        border-collapse: collapse;
+
+        th.skill-category,
+        td.skill-details {
+            padding: 6px 12px 6px 0;
+            vertical-align: top;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        th.skill-category {
+            width: 34%;
+            font-weight: 600;
+            color: $text-color;
+            text-align: left;
+        }
+
+        td.skill-details {
+            width: 66%;
+            padding-right: 0;
+            color: $text-color-secondary;
+        }
+    }
     .item {
         margin-bottom: 15px;
         overflow: hidden;
