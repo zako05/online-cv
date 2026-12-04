@@ -9,8 +9,9 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {% assign skill_names = site.data.data.skills.toolset | map: "name" %}
+  {% assign skill_details_list = site.data.data.skills.toolset | map: "details" | compact %}
   <meta name="description" content="{{ page.description | default: site.description | default: 'A beautiful Jekyll theme for creating resume' | strip_newlines }}">
-  <meta name="keywords" content="{{ site.data.data.sidebar.tagline }}, {{ skill_names | join: ', ' }}, {{ site.data.data.sidebar.name }}">
+  <meta name="keywords" content="{{ site.data.data.sidebar.tagline }}, {{ skill_names | join: ', ' }}{% if skill_details_list.size > 0 %}, {{ skill_details_list | join: ', ' }}{% endif %}, {{ site.data.data.sidebar.name }}">
   <meta name="author" content="{{ site.data.data.sidebar.name }}">
   <meta name="application-name" content="{{ site.title }} Online CV">
   <meta name="robots" content="{{ page.robots | default: 'index, follow' }}">
@@ -133,10 +134,11 @@
           }
         ],
         "serviceType": {{ site.data.data.sidebar.tagline | jsonify }},
-        "keywords": "{{ site.data.data.sidebar.tagline }}, {{ skill_names | join: ', ' }}",
+        "keywords": "{{ site.data.data.sidebar.tagline }}, {{ skill_names | join: ', ' }}{% if skill_details_list.size > 0 %}, {{ skill_details_list | join: ', ' }}{% endif %}",
         "knowsAbout": [
           {{ site.data.data.sidebar.tagline | jsonify }}{% for skill in site.data.data.skills.toolset %},
-          {{ skill.name | jsonify }}{% endfor %}
+          {{ skill.name | jsonify }}{% if skill.details %}{% assign detail_items = skill.details | split: ", " %}{% for item in detail_items %},
+          {{ item | strip | jsonify }}{% endfor %}{% endif %}{% endfor %}
         ],
         "sameAs": [
           "https://github.com/{{ site.data.data.sidebar.github }}",

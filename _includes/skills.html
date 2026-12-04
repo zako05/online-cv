@@ -36,20 +36,16 @@
     </h2>
   
     <div class="skillset">
-  
-      {% for skill in skills.toolset %}
-      <div class="item">
-  
-        <h3 class="level-title">{{ skill.name }}</h3>
-  
-        <div class="level-bar">
-          <div class="level-bar-inner" data-level="{{ skill.level }}">
-          </div>
-        </div><!--//level-bar-->
-  
-      </div><!--//item-->
-      {% endfor %}
-  
+      <table class="skills-table">
+        <tbody>
+          {% for skill in skills.toolset %}
+          <tr>
+            <th scope="row" class="skill-category">{{ skill.name }}</th>
+            <td class="skill-details">{{ skill.details | default: skill.level }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
     </div>
   
   </section><!--//skills-section-->

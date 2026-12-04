@@ -26,7 +26,7 @@ sidebar:
     tau: zakmichal
     files:
       - type: PDF
-        path: download_cv/CV-Michal-Zak-20261120.pdf
+        path: download_cv/CV-Michal-Zak-20261204.pdf
 
     languages:
       - idiom: English
@@ -41,77 +41,62 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      Over the past years, I've primarily focused on the technical aspects of testing.
-      This includes gaining a comprehensive understanding of how complex software systems interact
-      to design robust, scalable test automation solutions based on modern best practices.
-      I thrive on collaborating with colleagues to solve technical challenges,
-      constantly expanding my skills through continuous team learning.
-      With an open and communicative mindset,
-      my easy-going and friendly personality helps me bridge communication and align with team needs.
-      I continuously strive to deliver high-quality software under demanding technical conditions.
+      Senior Test Automation Engineer with 9+ years of experience designing scalable E2E, API, and performance test automation frameworks using Playwright, Cypress, TypeScript/JavaScript, and Grafana K6.
+      Strong focus on CI/CD reliability (GitHub Actions, GitLab CI, Jenkins, Docker), root-cause flakiness elimination, and shift-left collaboration with developers to raise software quality across complex B2B SaaS and web/desktop products.
+      Experienced in remote-first international teams across Europe (CET/CEST) and integrating AI-assisted CLI workflows into practical QA verification.
 experiences:
     - role: Senior Test Automation Engineer
       time: Aug 2025 - Jun 2026
       company: Trezor, Prague
       projects: |
         Trezor Suite (Open-source application for managing secure hardware wallets)
-        - Architected and maintained Playwright (TypeScript) E2E test suites using Page Object Model (POM) and custom fixtures for core crypto workflows (onboarding, passphrase handling)
-        - Eliminated CI test flakiness and Electron teardown delays in GitHub Actions pipelines using Currents.dev
-        - Implemented automated testing for product analytics events and link validity checks using TypeScript, Python, and AI agentic CLI workflows (Antigravity CLI)
-      techStack: TypeScript, Node.js, React, React Native, Playwright, Currents.dev, WebSocket, REST API, Python, Git (GitHub Actions), Antigravity CLI
+        - Architected and maintained Playwright (TypeScript) E2E test suites across Web and Electron using Page Object Model (POM), custom fixtures/matchers, and Redux state-level hardware mocking for core crypto and device workflows
+        - Stabilized GitHub Actions CI pipelines by resolving flaky E2E specs and Electron teardown delays using Currents.dev
+        - Built automated verification for product analytics events and link validity checks using TypeScript, Python, and AI agentic CLI workflows (Antigravity CLI)
+      techStack: TypeScript, Node.js, React, Redux, Electron, React Native, Playwright, Currents.dev, WebSocket, REST API, Python, Git (GitHub Actions), Antigravity CLI
     - role: Senior Test Automation Engineer
       time: Aug 2023 - Jun 2025
       company: Instea, Bratislava
       projects: |
         US Quick Online 1.0 & 2.0 (B2B web-based app to manage clinical supply chain logistics)
-        - Designed and managed load and performance testing frameworks from scratch using Grafana K6 in JavaScript for both projects
+        - Designed and maintained Grafana K6 load and performance testing frameworks from scratch in JavaScript for both platforms
 
         US Quick Dispatch Dashboard (Internal web-based app for dispatching international shipments)
-          - Built end-to-end (E2E) and REST/GraphQL API test suites with Playwright, implementing parallel worker token-refresh synchronization to eliminate CI race conditions
-          - Set up and optimized Dockerized CI pipelines in Jenkins for efficient application testing
-      techStack: JavaScript/TypeScript, Node.js, React, REST & GraphQL, Git (GitHub/Bitbucket), MS Playwright, Grafana Labs K6, Docker, Jenkins
-    - role: Senior Test Automation Engineer
-      time: Jun 2023 - Jul 2023
-      company: Vectary, Bratislava
-      details: |
-        (Online 3D design and augmented reality platform)
-        - Developed and maintained end-to-end and REST/GraphQL API tests with Cypress.io
-        - Configured and optimized CI pipeline in Bitbucket for application testing
-      techStack: JavaScript/TypeScript, REST & GraphQL, Git (Bitbucket), Docker, Cypress.io
+          - Built E2E and REST/GraphQL API test suites with Playwright (JavaScript/TypeScript), implementing parallel worker token-refresh synchronization to eliminate CI race conditions
+          - Set up and optimized Dockerized CI test pipelines in Jenkins for reliable, repeatable test execution
+      techStack: JavaScript, TypeScript, Node.js, React, REST & GraphQL, Git (GitHub/Bitbucket), Playwright, Grafana K6, Docker, Jenkins
     - role: Senior Test Automation Engineer
       time: Jul 2021 - Dec 2022
       company: Vestberry, Bratislava
       details: |
         (B2B SaaS for VC portfolio management, providing data insights and automated reporting)
-        - Architected automated testing framework from scratch with Cypress.io (Page Object Model) adhering to best practices
-        - Managed E2E and REST/GraphQL API tests with isolated PostgreSQL test data in Docker
-        - Set up and managed CI pipeline in GitLab for efficient application testing
-      techStack: JavaScript/TypeScript, Node.js, React, Postgres, REST & GraphQL, Git (GitLab), Docker, Cypress.io, Jest
+        - Architected a greenfield Cypress.io (Page Object Model) test automation framework from scratch adhering to maintainable engineering practices
+        - Built and maintained E2E and REST/GraphQL API test suites backed by isolated Dockerized PostgreSQL test data
+        - Set up and managed CI test pipelines in GitLab CI for automated regression feedback on merge requests
+      techStack: JavaScript, TypeScript, Node.js, React, PostgreSQL, REST & GraphQL, Git (GitLab CI), Docker, Cypress.io, Jest
     - role: Software Test Engineer
       time: Feb 2019 - Oct 2020
       company: Innovatrics, Bratislava
       projects: |
         Fingera (B2B SaaS solution providing biometric access control and attendance management for SMBs)
-        - Manually tested the attendance system “Fingera” with expertise in biometric technologies for fingerprint and facial recognition
-        - Managed automated tests in Selenium WebDriver (Ruby, Cucumber + Capybara) for the “Fingera” attendance system incorporating biometric features like fingerprint and facial recognition
-        - Designed and implemented a test automation framework using Cypress.io for a novel cloud-based solution
-      techStack: Ruby, Ruby on Rails, Postgres, React, Git (Bitbucket), Docker, Selenium WebDriver, Cucumber, Capybara, Cypress.io
+        - Designed and implemented a greenfield Cypress.io test automation framework for a new cloud-based solution
+        - Maintained automated test suites in Selenium WebDriver (Ruby, Cucumber, Capybara) covering biometric fingerprint and facial recognition workflows
+        - Performed exploratory and regression testing across hardware-integrated biometric attendance flows
+      techStack: Ruby, Ruby on Rails, PostgreSQL, React, Git (Bitbucket), Docker, Selenium WebDriver, Cucumber, Capybara, Cypress.io
     - role: Software Test Engineer - Lead
       time: Jan 2017 - Oct 2018
       company: Box+Dice, Melbourne
       details: |
         (B2B SaaS Real estate CRM for agents and agencies to manage contacts, listings, and sales)
-        - Managed a testing team to ensure timely delivery of bug-free products to client
-        - Implemented Agile values and principles to facilitate seamless integration of testing into development process
-        - Facilitated regular communication with testers through individual sessions, e.g. stand-ups, retrospectives, etc.
-        - Executed various test plans to ensure timely delivery of releases to clients with minimal bugs
-      techStack: PHP, Ruby on Rails, Backbone.js, CoffeeScript, React Native, MariaDB, Postgres, Git (GitHub), Jenkins, Jasmine, Selenium WebDriver, Appium
+        - Led a QA team of testers to coordinate release quality, test planning, and Agile ceremonies (stand-ups, retrospectives)
+        - Built and maintained automated web and mobile tests using Selenium WebDriver, Appium, and Jenkins CI
+      techStack: PHP, Ruby on Rails, Backbone.js, CoffeeScript, React Native, MariaDB, PostgreSQL, Git (GitHub), Jenkins, Jasmine, Selenium WebDriver, Appium
 education:
-    - degree: Upper Intermediate, English
-      university: New Horizon College of English in New Zealand
+    - degree: Ing., Informatics (Master's Equivalent)
+      university: Slovak University of Technology, Bratislava
       details: |
-    - degree: Ing., Informatics
-      university: Slovak University of Technology
+    - degree: Intensive English Language Studies
+      university: New Horizon College of English, New Zealand
       details: |
 certificates:
     - title: ISTQB Certified Tester Foundation Level, License 297
@@ -173,38 +158,20 @@ skills:
     title: Skills &amp; Proficiency
 
     toolset:
-      - name: Exploratory Testing
-        level: 100%
-      
-      - name: E2E Test Automation
-        level: 90%
-      
-      - name: API Test Automation
-        level: 60%
-      
-      - name: Playwright
-        level: 80%
-     
-      - name: Git / GitHub
-        level: 40%
-     
-      - name: JavaScript
-        level: 60%
-     
-      - name: TypeScript
-        level: 50%
-     
-      - name: React / Node.js / GraphQL
-        level: 30%
-     
-      - name: CI/CD (Docker)
-        level: 30%
-      
-      - name: Zsh / Vim
-        level: 30%
+      - name: Testing Principles
+        details: E2E Test Automation, API Test Automation, Performance & Load Testing, Exploratory Testing, Shift-Left QA
 
-      - name: Antigravity CLI & custom Agent Skills
-        level: 60%
+      - name: Test Automation & Frameworks
+        details: Playwright, Cypress, Selenium WebDriver, Grafana K6, Jest, Page Object Model (POM), Custom Fixtures
+
+      - name: Languages, Frontend & API Testing
+        details: TypeScript, JavaScript (Node.js), React, Python, REST API, GraphQL, WebSockets, SQL (PostgreSQL)
+
+      - name: CI/CD & DevOps
+        details: Git, GitHub Actions, GitLab CI, Jenkins, Docker, Currents.dev
+
+      - name: AI Workflows
+        details: AI Agentic CLI Workflows (Antigravity CLI, Custom Agent Skills)
       
 # footer: >
 #     Designed with <i class="fas fa-heart"></i> by <a href="http://zakmichal.com" target="_blank" rel="nofollow">Michal Zak</a>

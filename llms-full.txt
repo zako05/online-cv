@@ -41,7 +41,7 @@ Tech Stack: {{ exp.techStack }}
 {% endif %}{% endfor %}
 ## Technical Skills & Proficiency
 {% for skill in site.data.data.skills.toolset %}
-- {{ skill.name }} ({{ skill.level }}){% endfor %}
+- {{ skill.name }}: {{ skill.details | default: skill.level }}{% endfor %}
 
 ## Education
 {% for edu in site.data.data.education %}

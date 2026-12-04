@@ -237,16 +237,16 @@ permalink: /openapi.json
       },
       "SkillItem": {
         "type": "object",
-        "description": "Technical skill and self-assessed proficiency percentage.",
-        "required": ["name", "level"],
+        "description": "Categorized technical skill group and tools.",
+        "required": ["name", "details"],
         "properties": {
           "name": {
             "type": "string",
-            "description": "Name of the tool, language, or testing discipline."
+            "description": "Skill category name (e.g. Test Automation & Frameworks)."
           },
-          "level": {
+          "details": {
             "type": "string",
-            "description": "Proficiency percentage (e.g. 90%)."
+            "description": "Comma-separated list of tools, languages, and practices."
           }
         }
       },
